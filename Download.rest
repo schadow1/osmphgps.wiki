@@ -1,11 +1,11 @@
 Maps
 
-* `executable file for Mapsource <http://bit.ly/f2jNxV>`_.
+* `executable file for Mapsource <http://bit.ly/f2jNxV>`_
 
-* installer for Mac RoadTrip
+* `installer for Mac RoadTrip <http://bit.ly/exKUEd>`_
 
-* compressed gmapsupp.img
+* compressed gmapsupp.img <http://bit.ly/gkrqQw>`_
 
-* README.txt
+* README.txt <http://bit.ly/ha3Nne>`_
 
-* Routability debugging report
+* Routability debugging report <http://bit.ly/hwRhy7>`_
