@@ -1,4 +1,6 @@
 Maps
+====
+Get maps for your Garmin GPS.
 
 * `executable file for Mapsource <http://bit.ly/f2jNxV>`_
 
