@@ -1,6 +1,6 @@
 Maps
 
-* [[executable file for Mapsource http://bit.ly/f2jNxV ]]
+* `executable file for Mapsource <http://bit.ly/f2jNxV>`_.
 
 * installer for Mac RoadTrip
 
