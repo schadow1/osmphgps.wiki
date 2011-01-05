@@ -1,0 +1,6 @@
+Maps
+* [[http://bit.ly/f2jNxV executable file for Mapsource]]
+* installer for Mac RoadTrip
+* compressed gmapsupp.img
+* README.txt
+* Routability debugging report
