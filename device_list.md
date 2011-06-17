@@ -26,6 +26,6 @@ Checklist of working Garmin GPS devices
         <td>OK</td>
         <td>OK</td>
         <td>OK</td>
-        <td> </td>
+        <td>  </td>
     </tr>
 </table>
