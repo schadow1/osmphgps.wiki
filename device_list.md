@@ -8,6 +8,7 @@ Checklist of working Garmin GPS devices
         <td>POI search</td>
         <td>Routing</td>
         <td>Routing</td>
+        <td>Notes</td> 
     </tr>
     <tr>
         <td>Nuvi 1310</td>
