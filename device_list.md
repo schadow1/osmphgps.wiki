@@ -7,6 +7,7 @@ Checklist of working Garmin GPS devices
         <td>City Search</td>
         <td>POI search</td>
         <td>Routing</td>
+        <td>Routing</td>
     </tr>
     <tr>
         <td>Nuvi 1310</td>
@@ -15,6 +16,7 @@ Checklist of working Garmin GPS devices
         <td>OK</td>
         <td>OK</td>
         <td>OK</td>
+        <td> </td>
     </tr>
     <tr>
         <td>Nuvi 255W</td>
@@ -23,5 +25,6 @@ Checklist of working Garmin GPS devices
         <td>OK</td>
         <td>OK</td>
         <td>OK</td>
+        <td> </td>
     </tr>
 </table>
