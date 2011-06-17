@@ -1,6 +1,4 @@
 Checklist of working Garmin GPS devices
-Model|Address search|Junction Search|City Search|POI search|Routing|
-Nuvi 1310
 <table>
     <tr>
         <td>Model</td>
@@ -14,6 +12,14 @@ Nuvi 1310
         <td>Nuvi 1310</td>
         <td> </td>
         <td> </td>
+        <td>OK</td>
+        <td>OK</td>
+        <td>OK</td>
+    </tr>
+    <tr>
+        <td>Nuvi 255W</td>
+        <td>OK</td>
+        <td>OK</td>
         <td>OK</td>
         <td>OK</td>
         <td>OK</td>
