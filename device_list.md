@@ -8,7 +8,6 @@ List of working Garmin GPS devices
         <td>City Search</td>
         <td>POI search</td>
         <td>Routing</td>
-        <td>Routing</td>
         <td>Notes</td> 
     </tr>
     <tr>
@@ -27,7 +26,7 @@ List of working Garmin GPS devices
         <td>OK</td>
         <td>OK</td>
         <td>OK</td>
-        <td> #22,  </td>
+        <td> #22  </td>
     </tr>
 </table>
 
