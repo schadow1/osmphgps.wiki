@@ -1,4 +1,5 @@
-Checklist of working Garmin GPS devices
+List of working Garmin GPS devices
+-----------------------------------
 <table>
     <tr>
         <td>Model</td>
@@ -29,3 +30,24 @@ Checklist of working Garmin GPS devices
         <td>  </td>
     </tr>
 </table>
+
+Old list
+---------
+GPSr
+
+    * eTrex Legend and Vista Cx, HCx
+    * GPSMAP 60CSx, 76Cx, 276C
+    * Nuvi 295w, 360, 610, 770, 5000, 660, 255w, 755t, 265wt, 255wt, 760, 250, 1300, 1310, 1460
+    * Xenon NAV350s
+    * Garmin Edge 705
+
+
+GPS enabled phones via Garmin Mobile XT
+
+    * Nokia E61, N85
+    * Samsung i780
+    * Sony Erickson Xperia
+    * Eten G500
+    * Glofiish M810, X500, X610 and X800
+    * Samsung i550w
+ 
