@@ -38,16 +38,6 @@ List of working Garmin GPS devices
         <td>https://github.com/maning/osmphgps/issues/19</td>
     </tr>
     <tr>
-        <td> </td>
-        <td> </td>
-        <td> </td>
-        <td> </td>
-        <td> </td>
-        <td> </td>
-        <td> </td>
-    </tr>
-
-    <tr>
         <td> Garmin Mobile XT on Win CE 5</td>
         <td>with issues </td>
         <td> </td>
@@ -56,7 +46,15 @@ List of working Garmin GPS devices
         <td> </td>
         <td>https://github.com/maning/osmphgps/issues/21 </td>
     </tr>
-
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+    </tr>
 </table>
 
 Old list
@@ -65,7 +63,7 @@ GPSr
 
     * eTrex Legend and Vista Cx, HCx
     * GPSMAP 60CSx, 76Cx, 276C
-    * Nuvi 295w, 360, 610, 770, 5000, 660, 255w, 755t, 265wt, 255wt, 760, 250, 1300, 1310, 1460
+    * Nuvi 295w, 360, 610, 770, 5000, 660, 755t, 265wt, 255wt, 760, 250, 1300, 1460
     * Xenon NAV350s
     * Garmin Edge 705
 
