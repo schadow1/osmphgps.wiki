@@ -48,13 +48,13 @@ List of working Garmin GPS devices
     </tr>
 
     <tr>
+        <td> Garmin Mobile XT on Win CE 5</td>
+        <td>with issues </td>
         <td> </td>
         <td> </td>
         <td> </td>
         <td> </td>
-        <td> </td>
-        <td> </td>
-        <td> </td>
+        <td>https://github.com/maning/osmphgps/issues/21 </td>
     </tr>
 
 </table>
