@@ -22,7 +22,7 @@ List of working Garmin GPS devices
     </tr>
     <tr>
         <td>Nuvi 255W</td>
-        <td>OK</td>
+        <td>OK, related issue#22</td>
         <td>OK</td>
         <td>OK</td>
         <td>OK</td>
