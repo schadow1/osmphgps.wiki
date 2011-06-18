@@ -8,7 +8,7 @@ List of working Garmin GPS devices
         <td>City Search</td>
         <td>POI search</td>
         <td>Routing</td>
-        <td>Notes</td> 
+        <td>Notes and Issues</td> 
     </tr>
     <tr>
         <td>Nuvi 1310</td>
@@ -26,7 +26,7 @@ List of working Garmin GPS devices
         <td>OK</td>
         <td>OK</td>
         <td>OK</td>
-        <td> #22  </td>
+        <td>https://github.com/maning/osmphgps/issues/22 </td>
     </tr>
 </table>
 
