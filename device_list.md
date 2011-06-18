@@ -28,6 +28,35 @@ List of working Garmin GPS devices
         <td>OK</td>
         <td>https://github.com/maning/osmphgps/issues/22 </td>
     </tr>
+    <tr>
+        <td>Nuvi 1200</td>
+        <td>with issues</td>
+        <td>OK</td>
+        <td>OK</td>
+        <td>OK</td>
+        <td>OK</td>
+        <td>https://github.com/maning/osmphgps/issues/19</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+    </tr>
+
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+    </tr>
+
 </table>
 
 Old list
