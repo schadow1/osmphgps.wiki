@@ -76,6 +76,7 @@ GPSr
     * Nuvi 295w, 360, 610, 770, 5000, 660, 755t, 265wt, 255wt, 760, 250, 1300, 1460
     * Xenon NAV350s
     * Garmin Edge 705
+    * Garmin Oregon 450
 
 
 GPS enabled phones via Garmin Mobile XT
