@@ -46,15 +46,6 @@ List of working Garmin GPS devices
         <td> </td>
         <td>https://github.com/maning/osmphgps/issues/21 </td>
     </tr>
-    <tr>
-        <td> </td>
-        <td> </td>
-        <td> </td>
-        <td> </td>
-        <td> </td>
-        <td> </td>
-        <td> </td>
-    </tr>
 <tr>
         <td>Nuvi 1360</td>
         <td> </td>
@@ -66,7 +57,7 @@ List of working Garmin GPS devices
     </tr>
 
 <tr>
-        <td>Etrex 30/td>
+        <td>Etrex 30</td>
         <td> </td>
         <td>OK</td>
         <td>OK</td>
