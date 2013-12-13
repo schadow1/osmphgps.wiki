@@ -55,6 +55,25 @@ List of working Garmin GPS devices
         <td> </td>
         <td> </td>
     </tr>
+<tr>
+        <td>Nuvi 1360</td>
+        <td> </td>
+        <td>OK</td>
+        <td>OK</td>
+        <td>OK</td>
+        <td>OK</td>
+        <td> </td>
+    </tr>
+
+<tr>
+        <td>Etrex 30/td>
+        <td> </td>
+        <td>OK</td>
+        <td>OK</td>
+        <td>OK</td>
+        <td>OK</td>
+        <td> </td>
+    </tr>
     <tr>
         <td> </td>
         <td> </td>
