@@ -13,7 +13,7 @@ List of working Garmin GPS devices
     <tr>
         <td>Nuvi 1310</td>
         <td> </td>
-        <td> </td>
+        <td>OK</td>
         <td>OK</td>
         <td>OK</td>
         <td>OK</td>
@@ -21,7 +21,7 @@ List of working Garmin GPS devices
     </tr>
     <tr>
         <td>Nuvi 255W</td>
-        <td>with issues</td>
+        <td>verification</td>
         <td>OK</td>
         <td>OK</td>
         <td>OK</td>
@@ -30,7 +30,7 @@ List of working Garmin GPS devices
     </tr>
     <tr>
         <td>Nuvi 1200</td>
-        <td>with issues</td>
+        <td>verification</td>
         <td>OK</td>
         <td>OK</td>
         <td>OK</td>
@@ -39,7 +39,7 @@ List of working Garmin GPS devices
     </tr>
     <tr>
         <td> Garmin Mobile XT on Win CE 5</td>
-        <td>with issues </td>
+        <td>verification</td>
         <td> </td>
         <td> </td>
         <td> </td>
@@ -48,7 +48,7 @@ List of working Garmin GPS devices
     </tr>
 <tr>
         <td>Nuvi 1360</td>
-        <td> </td>
+        <td>OK</td>
         <td>OK</td>
         <td>OK</td>
         <td>OK</td>
@@ -58,7 +58,7 @@ List of working Garmin GPS devices
 
 <tr>
         <td>Etrex 30</td>
-        <td> </td>
+        <td>OK</td>
         <td>OK</td>
         <td>OK</td>
         <td>OK</td>
