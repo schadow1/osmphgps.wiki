@@ -12,7 +12,7 @@ List of working Garmin GPS devices
     </tr>
     <tr>
         <td>Nuvi 1310</td>
-        <td> </td>
+        <td>OK</td>
         <td>OK</td>
         <td>OK</td>
         <td>OK</td>
