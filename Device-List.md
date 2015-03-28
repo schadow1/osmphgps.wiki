@@ -65,6 +65,16 @@ List of working Garmin GPS devices
         <td>OK</td>
         <td> </td>
     </tr>
+
+<tr>
+        <td>GPSMap 62s</td>
+        <td>OK</td>
+        <td>OK</td>
+        <td>OK</td>
+        <td>OK</td>
+        <td>OK</td>
+        <td> </td>
+    </tr>
     <tr>
         <td> </td>
         <td> </td>
